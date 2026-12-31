@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.8",
-  "apkUrl": "https://raw.githubusercontent.com/gabriellesote/utilidades-atualizacoes/main/Utilidades-8.apk",
-  "sha256": "9728296828c504194ea181fcda78fbfde06d2fb743aa82157ef746a1020cd68f",
-  "notes": "GIF do X agora abre no celular e o app ficou mais simples de usar"
+  "versionCode": 10,
+  "versionName": "1.0.10",
+  "apkUrl": "https://raw.githubusercontent.com/gabriellesote/utilidades-atualizacoes/main/Utilidades-10.apk",
+  "sha256": "1ad8c895df014a55d08a78861197f9bf2194bc3bd4c349667872a99eed9fc70f",
+  "notes": "Corte de vídeo e som juntos, figurinha sempre no pacote escolhido, som corrigido para o WhatsApp e página de histórico"
 }
